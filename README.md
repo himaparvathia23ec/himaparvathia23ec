@@ -94,80 +94,115 @@ timeline
 
 ## ✦ Featured Projects
 
-### 🧠 BuildMyML · Intelligent Prompt-Based AutoML Framework
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1500&color=36BCF7&center=true&vCenter=true&width=700&lines=4+projects+%C2%B7+4+domains+%C2%B7+real+results;From+multi-agent+AI+to+fraud+detection+and+AR%2FVR" alt="projects tagline"/>
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1200&color=B388FF&width=420&height=32&lines=BuildMyML;Prompt+in%2C+ML+blueprint+out;9+agents+%C2%B7+RAG+%C2%B7+n8n" alt="project title"/>
+
+**Intelligent Prompt-Based AutoML Framework**
+
 > *Describe your ML problem in plain English. Get a complete, structured project blueprint.*
 
 A **multi-agent AutoML platform** built with a team of 4. I owned the **AI architecture, RAG, agents and n8n orchestration**.
 
 ```mermaid
 flowchart LR
-    U([User prompt]) --> R[Requirements Agent]
-    R --> C[Clarification Agent]
-    C --> G[(RAG · pgvector)]
-    G --> K[Critique Agent]
-    K --> B[Blueprint Agent]
-    B --> O([ML Project Blueprint])
+    A([Prompt]) --> B[Requirements]
+    B --> C[Clarify]
+    C --> D[(RAG)]
+    D --> E[Critique]
+    E --> F[Blueprint]
 ```
 
 - **9 specialized agents** covering requirements, clarification, RAG, critique and ML blueprint generation.
 - **RAG pipeline** on **pgvector** over curated markdown knowledge files.
 - Prompt engineering and state management for reliable multi-step agent flows.
-- **FastAPI** backend · **React** frontend · **Docker Compose** deployment · **n8n** orchestration.
-- Delivered a professional architecture document, a README with Mermaid diagrams and an interactive SVG architecture diagram.
+- **FastAPI** backend · **React** frontend · **Docker Compose** · **n8n** orchestration.
+- Delivered an architecture document, a README with Mermaid diagrams and an interactive SVG architecture diagram.
 
-`Python` `FastAPI` `React` `pgvector` `PostgreSQL` `n8n` `Docker` `LLMs` `RAG`
-
-🔗 **[View repository →](#)** *(add link)*
-
-<details>
-<summary><b>🛡️ AegisAI · Real-Time AI Email Security System</b></summary>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 <br/>
+
+[![Repo](https://img.shields.io/badge/View_Repository-302b63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himaparvathia23ec/BUILD-MY-ML)
+
+![Stars](https://img.shields.io/github/stars/himaparvathia23ec/BUILD-MY-ML?style=flat-square&color=7c4dff&logo=github) ![Commit](https://img.shields.io/github/last-commit/himaparvathia23ec/BUILD-MY-ML?style=flat-square&color=302b63)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1200&color=B388FF&width=420&height=32&lines=AegisAI;Phishing+caught+in+seconds" alt="project title"/>
+
+**Real-Time AI Email Security System**
 
 > *Catches phishing in your inbox and tells analysts why.*
 
-- AI-powered **phishing detection** with **Gmail OAuth** and ML-based classification.
-- Cut alert latency from **~4 minutes to under 10 seconds** with real-time notifications.
-- **SHAP-based threat explainability** so analysts can triage faster.
+- AI-powered phishing detection with **Gmail OAuth** and ML-based classification.
+- Alert latency cut from **~4 minutes to under 10 seconds** with real-time notifications.
+- **SHAP-based explainability** so analysts can triage faster.
 
-`Python` `Scikit-learn` `SHAP` `Gmail API` `OAuth`
-
-🔗 **[View repository →](#)** *(add link)*
-
-</details>
-
-<details>
-<summary><b>💳 Fraud Sentinel 2.0 · AI-Powered Fraud Detection Dashboard</b></summary>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![SHAP](https://img.shields.io/badge/SHAP-6A5ACD?style=flat-square) ![OAuth](https://img.shields.io/badge/Gmail_OAuth-EA4335?style=flat-square&logo=gmail&logoColor=white)
 
 <br/>
+
+[![Repo](https://img.shields.io/badge/View_Repository-302b63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himaparvathia23ec/AgeisAI-2)
+
+![Stars](https://img.shields.io/github/stars/himaparvathia23ec/AgeisAI-2?style=flat-square&color=7c4dff&logo=github) ![Commit](https://img.shields.io/github/last-commit/himaparvathia23ec/AgeisAI-2?style=flat-square&color=302b63)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1200&color=B388FF&width=420&height=32&lines=Fraud+Sentinel+2.0;94.2%25+F1+%C2%B7+0.3%25+FPR" alt="project title"/>
+
+**AI-Powered Fraud Detection Dashboard**
 
 > *High recall, very few false alarms.*
 
-- Trained **Logistic Regression, Random Forest and XGBoost** models.
-- Reached a **94.2% F1-score** with **SMOTE** and tuned decision thresholds, at a **0.3% false-positive rate**.
-- Built a **real-time inference API** and an interactive **Streamlit** monitoring dashboard.
+- **Logistic Regression, Random Forest and XGBoost** models.
+- **94.2% F1-score** with **SMOTE** and tuned decision thresholds, at a **0.3% false-positive rate**.
+- Real-time inference API with an interactive **Streamlit** monitoring dashboard.
 
-`Python` `XGBoost` `Scikit-learn` `SMOTE` `Streamlit`
-
-🔗 **[View repository →](#)** *(add link)*
-
-</details>
-
-<details>
-<summary><b>🥽 AR/VR AI-Memory Distortion Simulator</b></summary>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat-square) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 <br/>
+
+[![Repo](https://img.shields.io/badge/View_Repository-302b63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himaparvathia23ec/Fraud-Sentinel-2.0)
+
+![Stars](https://img.shields.io/github/stars/himaparvathia23ec/Fraud-Sentinel-2.0?style=flat-square&color=7c4dff&logo=github) ![Commit](https://img.shields.io/github/last-commit/himaparvathia23ec/Fraud-Sentinel-2.0?style=flat-square&color=302b63)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1200&color=B388FF&width=420&height=32&lines=AR%2FVR+Memory+Simulator;72+FPS+on+Meta+Quest+2" alt="project title"/>
+
+**AI-Memory Distortion Simulator**
 
 > *An immersive crime-scene simulator for cognitive memory research.*
 
 - Built in **Unity** for **Meta Quest 2**.
-- Optimized rendering to a steady **72 FPS**, cutting frame drops by **40%**.
+- Optimized rendering to a steady **72 FPS**.
+- Reduced frame drops by **40%**.
 
-`Unity` `C#` `AR/VR` `Meta Quest 2`
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white) ![AR/VR](https://img.shields.io/badge/AR%2FVR-7B1FA2?style=flat-square)
 
-🔗 **[View repository →](#)** *(add link)*
+<br/>
 
-</details>
+[![Repo](https://img.shields.io/badge/View_Repository-302b63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himaparvathia23ec/AR_CrimeScene)
+
+![Stars](https://img.shields.io/github/stars/himaparvathia23ec/AR_CrimeScene?style=flat-square&color=7c4dff&logo=github) ![Commit](https://img.shields.io/github/last-commit/himaparvathia23ec/AR_CrimeScene?style=flat-square&color=302b63)
+
+</td>
+</tr>
+</table>
 
 <br/>
 
